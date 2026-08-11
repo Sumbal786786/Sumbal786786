@@ -5,7 +5,7 @@ Computer Science Student | Full-Stack Developer | Graphic Designer
 </h3>
 
 <p align="center">
-  I build responsive, modern web applications and enjoy turning ideas into functional digital experiences.
+  I build responsive and modern web applications using front-end and back-end technologies.
 </p>
 
 <p align="center">
@@ -17,15 +17,15 @@ Computer Science Student | Full-Stack Developer | Graphic Designer
 ## 👩‍💻 About Me
 
 - 🎓 Computer Science Student
-- 💻 Full-Stack Developer with experience in Front-End & Back-End Development
-- ⚛️ Experienced with React.js, JavaScript, HTML & CSS
-- 🖥️ Backend development with Node.js, Express.js & REST APIs
-- 🗄️ Working with MongoDB & Mongoose
-- 🎨 Interested in Graphic Design and UI/UX
-- 🌱 Continuously learning new technologies and improving my development skills
-- 🚀 Building real-world projects to strengthen my technical expertise
-- 🤝 Open to collaborating on interesting development projects
-- ⚡ Always learning, building, and improving
+- 💻 Full-Stack Developer
+- 🌐 Experienced in Front-End & Back-End Development
+- ⚛️ React.js, JavaScript, HTML5 & CSS3
+- 🖥️ Node.js, Express.js & REST APIs
+- 🗄️ MongoDB & Mongoose
+- 🎨 Graphic Design & UI/UX
+- 🚀 Interested in building real-world applications
+- 🌱 Always learning and improving my development skills
+- 🤝 Open to collaboration on interesting projects
 
 ---
 
@@ -61,22 +61,19 @@ Computer Science Student | Full-Stack Developer | Graphic Designer
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 ### 🔗 Tiny URL
 
-A full-stack URL shortening application built with React, Node.js, Express.js and MongoDB.
+A full-stack URL shortening application.
 
-- Front-End: React.js
-- Back-End: Node.js & Express.js
-- Database: MongoDB
-- API: REST API
+**Tech:** React.js • Node.js • Express.js • MongoDB • REST API
 
 ---
 
 ### 🍳 Recipe App
 
-A responsive recipe application focused on displaying and exploring recipes.
+A responsive recipe application for exploring recipes.
 
 🔗 [Live Demo](https://capable-lolly-753d4f.netlify.app/)
 
@@ -84,7 +81,7 @@ A responsive recipe application focused on displaying and exploring recipes.
 
 ### 🌦️ Weather App
 
-A responsive weather application built to practice API integration and front-end development.
+A responsive weather application built with front-end technologies and API integration.
 
 🔗 [Live Demo](https://luminous-licorice-da36cd.netlify.app/)
 
@@ -92,39 +89,33 @@ A responsive weather application built to practice API integration and front-end
 
 ### 🎬 Netflix Clone
 
-A Netflix-inspired front-end project built to practice modern React development, responsive layouts, routing, and UI design.
+A Netflix-inspired web application built to practice React, responsive UI, routing, and modern front-end development.
 
 ---
 
-## 📊 GitHub Statistics
+## 💡 What I Do
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumbal786786&show_icons=true&locale=en" alt="Sumbal's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sumbal786786&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sumbal786786&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</p>
+| Area | Skills |
+|------|--------|
+| Front-End | HTML, CSS, JavaScript, React |
+| Back-End | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| APIs | REST APIs |
+| Programming | C, C++, Python, JavaScript |
+| Design | Adobe Illustrator, UI/UX |
+| Version Control | Git, GitHub |
 
 ---
 
 ## 📚 Currently Learning
 
-- React.js ⚛️
-- Advanced JavaScript
-- Node.js & Express.js
-- REST API Development
-- MongoDB
-- Full-Stack Web Development
-- UI/UX & Graphic Design
+- ⚛️ Advanced React.js
+- 🟨 Advanced JavaScript
+- 🟢 Node.js & Express.js
+- 🔌 REST API Development
+- 🍃 MongoDB
+- 🌐 Full-Stack Web Development
+- 🎨 UI/UX & Graphic Design
 
 ---
 
@@ -146,6 +137,12 @@ A Netflix-inspired front-end project built to practice modern React development,
 
 ---
 
+## ✨ Developer Philosophy
+
 <p align="center">
-  <b>✨ Always Learning • Always Building • Always Improving ✨</b>
+  <b>Learn • Build • Improve • Repeat 🚀</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
 </p>
