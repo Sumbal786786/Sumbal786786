@@ -1,148 +1,190 @@
-<h1 align="center">Hi 👋, I'm Sumbal Shahid</h1>
+<h1 align="center">
+  Hi 👋, I'm Sumbal Shahid
+</h1>
 
 <h3 align="center">
-Computer Science Student | Full-Stack Developer | Graphic Designer
+  💻 Full-Stack Developer | 🎨 Graphic Designer | 🎓 Computer Science Student
 </h3>
 
 <p align="center">
-  I build responsive and modern web applications using front-end and back-end technologies.
+  <a href="https://github.com/Sumbal786786">
+    <img src="https://komarev.com/ghpvc/?username=sumbal786786&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+  </a>
+</p>
+
+---
+
+<h2 align="center">👩‍💻 About Me</h2>
+
+<p align="center">
+  I'm a Computer Science student and Full-Stack Developer passionate about
+  building modern, responsive and user-friendly web applications.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sumbal786786&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  I work with both Front-End and Back-End technologies and enjoy turning
+  ideas into functional digital products.
+</p>
+
+<p align="center">
+  🎨 Alongside development, I have an interest in Graphic Design and UI/UX.
+</p>
+
+<p align="center">
+  🚀 Always learning • Always building • Always improving
 </p>
 
 ---
 
-## 👩‍💻 About Me
+<h2 align="center">💻 What I Do</h2>
 
-- 🎓 Computer Science Student
-- 💻 Full-Stack Developer
-- 🌐 Experienced in Front-End & Back-End Development
-- ⚛️ React.js, JavaScript, HTML5 & CSS3
-- 🖥️ Node.js, Express.js & REST APIs
-- 🗄️ MongoDB & Mongoose
-- 🎨 Graphic Design & UI/UX
-- 🚀 Interested in building real-world applications
-- 🌱 Always learning and improving my development skills
-- 🤝 Open to collaboration on interesting projects
+<p align="center">
 
----
+| 🌐 Front-End | ⚙️ Back-End | 🎨 Design |
+|:---:|:---:|:---:|
+| HTML5 | Node.js | Adobe Illustrator |
+| CSS3 | Express.js | UI/UX |
+| JavaScript | REST APIs | Web Design |
+| React.js | MongoDB | Responsive Design |
 
-## 🛠️ Tech Stack
-
-### 🌐 Front-End
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/>
-</p>
-
-### ⚙️ Back-End
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="45" height="45" alt="Express.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45" height="45" alt="MongoDB"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongoose/mongoose-original.svg" width="45" height="45" alt="Mongoose"/>
-</p>
-
-### 💻 Programming & Tools
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-  <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" width="45" height="45" alt="Adobe Illustrator"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🛠️ Technologies & Tools</h2>
 
-### 🔗 Tiny URL
+<p align="center">
 
-A full-stack URL shortening application.
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,python,cpp,c,git,github,vscode" />
 
-**Tech:** React.js • Node.js • Express.js • MongoDB • REST API
+</p>
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=figma,illustrator" />
+
+</p>
+
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+### 🔗 Tiny URL — Full-Stack URL Shortener
+
+A complete URL shortening application built with a React front-end and Node.js/Express back-end.
+
+**Technologies:**
+
+`React.js` `Node.js` `Express.js` `MongoDB` `Mongoose` `REST API`
 
 ---
 
 ### 🍳 Recipe App
 
-A responsive recipe application for exploring recipes.
+A responsive recipe application designed to explore and display recipes.
 
-🔗 [Live Demo](https://capable-lolly-753d4f.netlify.app/)
+🔗 **Live Demo:**  
+https://capable-lolly-753d4f.netlify.app/
 
 ---
 
 ### 🌦️ Weather App
 
-A responsive weather application built with front-end technologies and API integration.
+A responsive weather application built using front-end technologies and API integration.
 
-🔗 [Live Demo](https://luminous-licorice-da36cd.netlify.app/)
+🔗 **Live Demo:**  
+https://luminous-licorice-da36cd.netlify.app/
 
 ---
 
 ### 🎬 Netflix Clone
 
-A Netflix-inspired web application built to practice React, responsive UI, routing, and modern front-end development.
+A Netflix-inspired web application created to practice React development, routing, responsive layouts and modern UI design.
 
 ---
 
-## 💡 What I Do
+<h2 align="center">📊 GitHub Activity</h2>
 
-| Area | Skills |
-|------|--------|
-| Front-End | HTML, CSS, JavaScript, React |
-| Back-End | Node.js, Express.js |
-| Database | MongoDB, Mongoose |
-| APIs | REST APIs |
-| Programming | C, C++, Python, JavaScript |
-| Design | Adobe Illustrator, UI/UX |
-| Version Control | Git, GitHub |
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Sumbal786786&theme=github-dark&hide_border=true"
+    alt="GitHub Activity Graph"
+  />
+</p>
 
 ---
 
-## 📚 Currently Learning
+<h2 align="center">🟩 My GitHub Contributions</h2>
 
-- ⚛️ Advanced React.js
-- 🟨 Advanced JavaScript
-- 🟢 Node.js & Express.js
-- 🔌 REST API Development
-- 🍃 MongoDB
-- 🌐 Full-Stack Web Development
-- 🎨 UI/UX & Graphic Design
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sumbal786786&theme=github_dark"
+    alt="GitHub Profile Summary"
+  />
+</p>
 
 ---
 
-## 🤝 Connect With Me
+<h2 align="center">📚 Currently Learning</h2>
 
-<p align="left">
+<p align="center">
+
+⚛️ React.js  
+<br>
+🟨 Advanced JavaScript  
+<br>
+🟢 Node.js & Express.js  
+<br>
+🔌 REST API Development  
+<br>
+🍃 MongoDB  
+<br>
+🌐 Full-Stack Development  
+<br>
+🎨 UI/UX & Graphic Design
+
+</p>
+
+---
+
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
 
 <a href="https://www.linkedin.com/in/sumbal-shahid-a21759386/" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
+  <img
+    src="https://skillicons.dev/icons?i=linkedin"
+    width="45"
+    alt="LinkedIn"
+  />
 </a>
 
+&nbsp;&nbsp;
+
 <a href="https://www.instagram.com/itx.smbl_05/" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40"/>
+  <img
+    src="https://skillicons.dev/icons?i=instagram"
+    width="45"
+    alt="Instagram"
+  />
 </a>
 
 </p>
 
-📫 **Email:** sumbalshahid018@gmail.com
+<p align="center">
+  📧 <b>sumbalshahid018@gmail.com</b>
+</p>
 
 ---
 
-## ✨ Developer Philosophy
+<h2 align="center">✨ Developer Mindset</h2>
 
 <p align="center">
-  <b>Learn • Build • Improve • Repeat 🚀</b>
+
+<b>Learn → Build → Experiment → Improve → Repeat 🚀</b>
+
 </p>
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
+  ⭐ Thanks for visiting my profile!
 </p>
